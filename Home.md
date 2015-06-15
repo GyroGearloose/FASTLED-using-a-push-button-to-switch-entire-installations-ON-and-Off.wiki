@@ -1,5 +1,7 @@
 Welcome to the FASTLED-using-a-push-button-to-switch-entire-installations-ON-and-Off wiki!
 
+### Work still in progress
+
 
 Using a push button to switch entire installations ON and OFF
 On large installation of LED strips there are some issues. You should plug the power supply first and let it settle to avoid voltage swings. When connected to the strips there is around 1mA quiescence current per LED, that sums up to 144mA per meter; 1440mA for 10 meters.
