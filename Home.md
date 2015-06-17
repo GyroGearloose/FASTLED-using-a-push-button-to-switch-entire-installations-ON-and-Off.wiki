@@ -1,9 +1,7 @@
-Welcome to the FASTLED using a push button to switch entire installations ON and Off wiki! 
+**Welcome to the FASTLED using a push button to switch entire installations ON and Off wiki!** 
 
 ### Work still in progress
 
-
-Using a push button to switch entire installations ON and OFF
 
 On large installation of LED strips there are some issues: 
 
