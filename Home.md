@@ -4,15 +4,18 @@ Welcome to the FASTLED-using-a-push-button-to-switch-entire-installations-ON-and
 
 
 Using a push button to switch entire installations ON and OFF
-On large installation of LED strips there are some issues: 
+On large installation of LED strips there are some issues. You should plug the power supply first and let it settle to avoid voltage swings. When connected to the strips there is around 1mA quiescence current per LED, that sums up to 144mA per meter; 1440mA for 10 meters.
 
-You should plug the power supply first and let it settle to avoid voltage swings. When connected to the strips there is around 1mA quiescence current per LED, that sums up to 144mA per meter; 1440mA for 10 meters.
+
 If you want to make a switch controlled by Arduino or Teensy the board has to run all the time and you have to read the push button constantly, even if the light installation is off. 
 As the button cannot be read during a loop you have to use valuable interrupt pins (especially on Arduinos) to make sure the button press is not “overlooked”.
-Certainly one can achieve the same with a beefy ON_OFF switch
-but we want to have a slick tiny push button (e.g. for those who 
-use the push button included in most incremental encoders).
 
+
+Certainly one can achieve the same with a beefy ON_OFF switch 
+like this, but we want to have a slick tiny push button 
+(e.g. for those who use the push button included in most 
+incremental encoders).
+https://cloud.githubusercontent.com/assets/5471090/8201480/c4b0b526-14d1-11e5-9396-ee7772e520ce.jpg
 
 
  
