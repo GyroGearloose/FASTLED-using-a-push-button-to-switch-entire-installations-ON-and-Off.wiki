@@ -1,4 +1,4 @@
-Welcome to the FASTLED using a push button to switch entire installations ON and Off wiki!
+Welcome to the FASTLED using a push button to switch entire installations ON and Off wiki! 
 
 ### Work still in progress
 
@@ -40,7 +40,7 @@ https://www.adafruit.com/products/1400
 They are using just the same principle.
 
 ### Not enough? I can understand you. Let’s dig into the details:
-
+***
 
 ### Understanding the circuit
 
@@ -61,10 +61,11 @@ However, a common transistors rarely go above 1-2A; and for a [Relay](http://www
 Please stay away of N-Channel MosFETs because when switched off they cut off the ground while +5V is still on, and will damage your LED strip.
 A quote from [Adafruit’s Uberguide](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices) on Neopixel:
 
--	Avoid connecting NeoPixels to a live circuit. If you simply must, always connect ground first, then +5V, then data. Disconnect in the reverse order.
+-	Avoid connecting NeoPixels to a live circuit. If you simply _must, always connect ground first_, then +5V, then data. Disconnect in the reverse order.
 
 -	If powering the pixels with a separate supply, apply power to the pixels before applying power to the microcontroller.
 
+***
 ##The Logic:
 NAND gates have this logic:
 
@@ -85,7 +86,7 @@ As we tie the both inputs together the logic is reduced to this:
 
 C1 pulls NAND 1 to Low, 
 
-Output = High
+**Output = High**
 
 PNP MosFet is switched OFF
 
@@ -99,7 +100,7 @@ loads C2
 
 The charged C2 pulls NAND 1 to high, 
 
-Output = Low
+**Output = Low**
 
 PNP MosFet is switched ON
 
@@ -108,6 +109,7 @@ what reloads C1
 
 #The Logic Part toggles the output between Low and High and keeps this state until the button is pressed again.
 
+***
 
 Now the part where the trouble starts:
 
@@ -150,6 +152,7 @@ This is an example of a so-called Darlington Transistor: it has a driver Transis
 
 Always keep in mind: if the output is not enough, just place a second or third Transistor / FET in parallel. At a certain point you might have to start to play with the Base Resistor value.
 
+***
 
 Next Step: 
 Breadboard it !!
@@ -170,6 +173,9 @@ Attach the button pins e.g. to your rotary encoder button (usually the two pins 
 
 It powers first the LED strip(s), and the µController. The delay caused by the µController to ‘boot’ (and the ‘sanity delay’ in the setup() Mark Kriegsman includes in his sketches) your new circuit follows exactly the rules Adafruit suggests.
  
+***
+
+***
 
 Just to make this Tutorial complete, here is an example of a NPN Low Side driver.
 DO NOT USE  IT ON LED STRIPS !
@@ -178,7 +184,6 @@ The circuit of Mosaic Industries is very versatile. Chapeau!
 Check out their tutorial, they have more on it, e.g. 
 short press turns power to a circuit ON, but a longer button hold is needed to toggle it OFF.
 http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/electronic-circuits/push-button-switch-turn-on/latching-toggle-power-switch
-
 
 
 
