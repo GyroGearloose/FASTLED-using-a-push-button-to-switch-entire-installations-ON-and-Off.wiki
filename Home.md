@@ -64,11 +64,121 @@ A quote from [Adafruit’s Uberguide](https://learn.adafruit.com/adafruit-neopix
 
 -	If powering the pixels with a separate supply, apply power to the pixels before applying power to the microcontroller.
 
-#The Logic:
+##The Logic:
 NAND gates have this logic:
+
 ![nand logic all](https://cloud.githubusercontent.com/assets/5471090/8201596/c164b38a-14d2-11e5-8468-94326bf2e4be.jpg)
 
 As we tie the both inputs together the logic is reduced to this:
+
 ![nand logic reduced](https://cloud.githubusercontent.com/assets/5471090/8201600/cbf58be4-14d2-11e5-9e01-ac345f857dba.jpg)
+
+###The NAND gate simply inverses the signal applied
+
+####How does it work?
+
+
+###Initial State (when powered ON):
+
+![schematic 02 initial state](https://cloud.githubusercontent.com/assets/5471090/8201498/01dfa7f4-14d2-11e5-8e6e-4cfa59cfe1fd.jpg)
+
+C1 pulls NAND 1 to Low, 
+
+Output = High
+
+PNP MosFet is switched OFF
+
+In addition the Output of NAND 1 = High,
+loads C2 
+
+
+###Button Pressed: 
+
+![schematic 02 switchedl state](https://cloud.githubusercontent.com/assets/5471090/8201506/194da15c-14d2-11e5-84f9-d8350f3bd9a5.jpg)
+
+The charged C2 pulls NAND 1 to high, 
+
+Output = Low
+
+PNP MosFet is switched ON
+
+In addition the Output of NAND 2 = High,
+what reloads C1 
+
+#The Logic Part toggles the output between Low and High and keeps this state until the button is pressed again.
+
+
+Now the part where the trouble starts:
+
+Selecting the Logic IC
+
+Mosaic Industries quotes: “Any CMOS NAND gate can be used, including Schmitt trigger gates. In fact, any inverting devices can be used with minor changes to the circuit: a hex inverter, open collector inverters, NAND or NOR gates, transistors, FETs or MOSFETs.”
+
+My choice was an IC from the 7400 family, the SN74LS02N; built the circuit and nothing worked as promised!
+I found that there are a myriad of ICs out there and they have little but mean differences in their pinouts. To top it off, the data sheets do not always have such handy schematics:
+
+
+Make sure you have the exact datasheet for the IC you are using. 
+Little differences in naming can make a big difference in pinout.
+Sketch a logic circuit as shown above. A, and B are inputs, Y is output.
+
+Selecting the MosFET
+MosFETs use the Field Effect to close the gap between Source and Drain. 
+
+In a Nutshell: 
+Source can be compared with a water reservoir; Drain is the hose you are pumping water in; Gate is the valve that opens. 
+Only if the Gate is opened wide enough, water will flow. 
+
+
+The voltage necessary on the gate is usually 9 .. 12V to open the gate enough.
+As our LED strips are running on 5V we have to find a MosFET that opens its gate already at 5V.
+Look for a PNP Logic Level MosFET or a PNP Darlington Transistor
+
+From Sparkfun 27A for just one Dollar:
+https://www.sparkfun.com/products/10349
+
+My friends from Renesas provided me with this dude: NP83P04PDG   - whooping 83 Amps (!)
+http://documentation.renesas.com/doc/DocumentServer/D18690EJ3V0DS00.pdf
+
+However, it might be hard to find
+http://www.alibaba.com/product-detail/-MOSFET-P-CH-40V-83A_60202298034.html
+http://parts.serendipityelectronicsinc.com/?part=NP83P04PDG&search=search
+
+A pretty good match for a Adafruit 5V/10A power supply is the TIP137 – 8A (12A peak)
+This is an example of a so-called Darlington Transistor: it has a driver Transistor already included in the package. In this case add a 2.2K Resistor at the  Base.
+
+Always keep in mind: if the output is not enough, just place a second or third Transistor / FET in parallel. At a certain point you might have to start to play with the Base Resistor value.
+
+
+Next Step: 
+Breadboard it !!
+Before you heat up your solder iron, make sure the circuit works, even if it looks so simple.
+(I can tell you, I’ve been in the valley of tears!)
+
+
+Then you are ready to make your own strip board:
+
+For high amperage you might have to put thick solder lines on the power strips
+They are usually 0.035mm thick and 2.5mm wide. That results in a resistance of 1.5 mOhm  per every 10mm. Without it 30A will burn the traces out.
+https://www.youtube.com/watch?t=288&v=L9q5vwCESEQ
+
+You also want to check the temperature of the driver Transistor / MosFET – just to make sure.
+Yes, they can get hot – very hot: the Junction temp of a TIP137 is max 150°C, and the FQP27P06 from Sparkfun rates with 175°C. If you can still (carefully !) touch them you are absolutely on the safe side.
+
+Attach the button pins e.g. to your rotary encoder button (usually the two pins opposite to the three pins) and you got a slick design.
+
+It powers first the LED strip(s), and the µController. The delay caused by the µController to ‘boot’ (and the ‘sanity delay’ in the setup() Mark Kriegsman includes in his sketches) your new circuit follows exactly the rules Adafruit suggests.
+ 
+
+Just to make this Tutorial complete, here is an example of a NPN Low Side driver.
+DO NOT USE  IT ON LED STRIPS !
+
+The circuit of Mosaic Industries is very versatile. Chapeau!
+Check out their tutorial, they have more on it, e.g. 
+short press turns power to a circuit ON, but a longer button hold is needed to toggle it OFF.
+http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/electronic-circuits/push-button-switch-turn-on/latching-toggle-power-switch
+
+
+
 
 
