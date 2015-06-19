@@ -38,7 +38,7 @@ https://www.adafruit.com/products/1400
 They are using just the same principle.
 
 ### Not enough? I can understand you. You can now dig into the details:
-Understand the circuit
+How does the circuit work ?
 
 Select the Logic IC
 
