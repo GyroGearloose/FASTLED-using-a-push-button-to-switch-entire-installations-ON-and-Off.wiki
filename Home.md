@@ -37,7 +37,8 @@ incremental encoders).
 https://www.adafruit.com/products/1400
 They are using just the same principle.
 
-### Not enough? I can understand you. Let’s dig into the details:
+### Not enough? I can understand you. You can now dig into the details,
+or for the ones who just want the results can go here:
 ***
 
 ### Understanding the circuit
