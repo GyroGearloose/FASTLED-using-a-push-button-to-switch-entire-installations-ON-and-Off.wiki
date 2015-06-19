@@ -54,11 +54,11 @@ Create your Strip Board
  
 ### For for the ones who just want the results can go here directly:
 
-8  Ampere Switch
+     8  Amps Switch
 
-27 Ampere Switch
+27 Amps Switch
 
-80 Ampere Switch
+80 Amps Switch
 
 
 
