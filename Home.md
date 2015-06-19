@@ -39,16 +39,23 @@ They are using just the same principle.
 
 ### Not enough? I can understand you. You can now dig into the details:
 Understand the circuit
+
 Select the Logic IC
+
 Select the MosFET
+
 Breadboard it !!
+
 Debug it
+
 Schematics
+
 Create your Strip Board
  
 ### For for the ones who just want the results can go here directly:
 
 Schematics
+
 
 
 
