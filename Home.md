@@ -167,6 +167,11 @@ Look for a PNP Logic Level MosFET or a PNP Darlington Transistor
 
 From Sparkfun 27A for just one Dollar:
 https://www.sparkfun.com/products/10349
+http://www.adafruit.com/products/1794
+
+From ONsemi  BBS3002 – whooping 100 Amps (!)   for 4.10$
+http://www.digikey.com/product-detail/en/BBS3002-DL-1E/BBS3002-DL-1EOSCT-ND/5213194
+
 
 My friends from Renesas provided me with this dude: NP83P04PDG   - whooping 83 Amps (!)
 http://documentation.renesas.com/doc/DocumentServer/D18690EJ3V0DS00.pdf
@@ -177,9 +182,16 @@ http://parts.serendipityelectronicsinc.com/?part=NP83P04PDG&search=search
 
 A pretty good match for a Adafruit 5V/10A power supply is the TIP137 – 8A (12A peak)
 This is an example of a so-called Darlington Transistor: it has a driver Transistor already included in the package. In this case add a 2.2K Resistor at the  Base.
+http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=tip137
+(Hey, for the same price you get the 27A version from Sparkfun!)
 
 ![](https://cloud.githubusercontent.com/assets/5471090/10121834/b838fc1c-64ff-11e5-972c-2a86c0ce3d97.jpg)
 ![](https://cloud.githubusercontent.com/assets/5471090/8201516/366bd268-14d2-11e5-9cb2-29d78e6f4273.jpg)
+
+Digikey Search: [PNP logic level MosFet](http://www.digikey.com/product-search/en?FV=fff40015%2Cfff8007d%2C9780014%2C980049d%2C98004a5%2C98004b8%2C98004d3%2C98004e6%2C98004fe%2C9800515%2C980052c%2C9800543%2C980058a%2C9800598%2C98005a2%2C98005bd%2C98005cf%2C98005e4%2C980061f%2C9800677%2C9800687%2C98006a9%2C98006b6%2C98006cd%2C98006e4%2C98006fb%2C98006ff%2C9800712%2C9800715%2C9800731%2C9800753%2C980075b%2C980075d%2C9800765%2C980078a%2C9800792%2C98007b2%2C98007b8%2C98007c6%2C98007ea%2C980080b%2C9800816%2C9800831%2C9800861%2C980087b%2C98008b1%2C98008b9%2C98008bc%2C98008c0%2C98008c6%2C98008ea%2C980093a%2C9800959%2C980097e%2C98009df%2C9800a04%2C9800a05%2C9800a50%2C9800a76%2C9800a7a%2C9800a7e%2C9800a88%2C9800a98%2C9800aa6%2C9800ab3%2C9800ac2%2C9800b2e%2C9800be2%2Cefc000f%2Cefc0012&mnonly=0&newproducts=0&ColumnSort=0&page=1&quantity=0&ptm=0&fid=0&pageSize=500)
+
+
+
 
 Always keep in mind: if the output is not enough, just place a second or third Transistor / FET in parallel. At a certain point you might have to start to play with the Base Resistor value.
 
@@ -217,6 +229,5 @@ The circuit of Mosaic Industries is very versatile. Chapeau!
 Check out their tutorial, they have more on it, e.g. 
 short press turns power to a circuit ON, but a longer button hold is needed to toggle it OFF.
 http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/electronic-circuits/push-button-switch-turn-on/latching-toggle-power-switch
-
 
 
