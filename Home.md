@@ -237,7 +237,7 @@ Well, almost nothing. The Field Effect is getting smaller, but still enough to k
 The Field Effect keeps on weakening over the time until the trace brakes open, and then the current stops flowing.
 This is the reason why in MosFET circuits you can find a Resistor between Gate and Source.
 
-https://cloud.githubusercontent.com/assets/5471090/10121974/c1427ea8-6506-11e5-8571-12109a5e9ced.jpg
+![](https://cloud.githubusercontent.com/assets/5471090/10121974/c1427ea8-6506-11e5-8571-12109a5e9ced.jpg)
 
 It pulls the Gate charge off and lets the MosFet switch OFF. Similar to a pull-up Resistor.
 The value is not critical at all, anything between 1KOhm and 1MOhm is fine. 
