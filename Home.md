@@ -222,6 +222,7 @@ That means we need to get the Vcc of the IC so far down that it never reaches 5.
 As the IC only draws about 1 mA a Voltage Divider seems to be a good solution.
 
 ![](https://cloud.githubusercontent.com/assets/5471090/10121777/336d40d6-64fc-11e5-93f3-baae15794776.jpg)
+
 Now the logic is working between 3V and 7V Input.
 
 
@@ -234,7 +235,23 @@ The Field Effect of a MosFET builds up a trace between Drain and Source. This is
 What happens when the Voltage at the Gate is switched off? Nothing !
 Well, almost nothing. The Field Effect is getting smaller, but still enough to keep the trace between Drain and Source open – and current still flows.
 The Field Effect keeps on weakening over the time until the trace brakes open, and then the current stops flowing.
-This is the reason why in MosFET circuits you can find a Resistor between Gate and Drain.
+This is the reason why in MosFET circuits you can find a Resistor between Gate and Source.
+
+https://cloud.githubusercontent.com/assets/5471090/10121974/c1427ea8-6506-11e5-8571-12109a5e9ced.jpg
+
+It pulls the Gate charge off and lets the MosFet switch OFF. Similar to a pull-up Resistor.
+The value is not critical at all, anything between 1KOhm and 1MOhm is fine. 
+
+If you need a quick and dirty power switch (or solid state relay) this is all you need.   
+. . . and yes, it can get hot!   
+. . . and yet, the metal strip on a PNP FET is +Voltage, so please don’t mount it to Ground. 
+
+![](https://cloud.githubusercontent.com/assets/5471090/10121984/1154243c-6507-11e5-94a7-e864d020dfa9.jpg)
+
+
+I added in my circuit the voltage divider and a ‘pull-up’ Resistor and finally the circuit works.
+
+![](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
 
 Then you are ready to make your own strip board:
 
@@ -262,4 +279,3 @@ The circuit of Mosaic Industries is very versatile. Chapeau!
 Check out their tutorial, they have more on it, e.g. 
 short press turns power to a circuit ON, but a longer button hold is needed to toggle it OFF.
 http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/electronic-circuits/push-button-switch-turn-on/latching-toggle-power-switch
-
