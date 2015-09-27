@@ -1,4 +1,4 @@
-**Welcome to the FASTLED using a push button to switch entire installations ON and Off wiki!** 
+### Welcome to the FASTLED using a push button to switch entire installations ON and Off wiki!
 
 
 
@@ -265,7 +265,8 @@ It's input range is 3-18V, that means your power supply can have 5.6V and everyt
 The 74xx Family's input range is 3-5V and if your power supply is slightly above this you have to add a voltage divider.  
 http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=CD4011BE
 http://www.conrad.de/ce/de/product/1015421/Logik-IC-CD4011BE-PDIP-14-Texas-Instruments?ref=searchDetail
-On the other hand I wanted to share that the problem can be solved with just 4 Resistors.
+
+**On the other hand I wanted to share that the problem can be solved with just 3 Resistors.**
 
 
 Then you are ready to make your own strip board:
