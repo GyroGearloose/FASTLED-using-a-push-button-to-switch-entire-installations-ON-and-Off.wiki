@@ -143,6 +143,7 @@ Mosaic Industries quotes: “Any CMOS NAND gate can be used, including Schmitt t
 ## If possible use the CD4011BPWR  
 http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=CD4011BE
 http://www.conrad.de/ce/de/product/1015421/Logik-IC-CD4011BE-PDIP-14-Texas-Instruments?ref=searchDetail
+
 The "minor changes to the circuit" took me long hours to figure out!
 
 However, my choice was an IC from the 7400 family, the SN74LS02N; built the circuit and nothing worked as promised!
