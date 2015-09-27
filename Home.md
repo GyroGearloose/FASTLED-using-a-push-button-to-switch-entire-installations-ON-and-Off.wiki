@@ -25,7 +25,7 @@ like this,
 ### This tutorial shows a small external circuit for a latching push button 
 ### You will get:
 -	Low cost: components less than 2$
--	High current capabilities: typical 24A; can be up to 100A depending on the MosFet
+-	High current capabilities: typical 25A; can be up to 100A depending on the MosFet
 -	Output current is easily scalable
 -	Select state when initially plugged in: OFF or ON
 -	No code to handle in your sketch
@@ -56,7 +56,7 @@ They are using just the same principle.
 [  8  Amps Switch](https://cloud.githubusercontent.com/assets/5471090/8201516/366bd268-14d2-11e5-9cb2-29d78e6f4273.jpg)
  [with TIP137](http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=tip137)
 
-[24 Amps Switch](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
+[25 Amps Switch](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
  [with NDP6020P](https://www.sparkfun.com/products/12901)
 
 [100 Amps Switch](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
@@ -172,7 +172,7 @@ The voltage necessary on the gate is usually 9 .. 12V to open the gate enough.
 As our LED strips are running on 5V we have to find a MosFET that opens its gate already at 5V.
 ### Look for a PNP Logic Level MosFET or a PNP Darlington Transistor
 
-From Sparkfun 27A for just one Dollar:
+From Sparkfun 25A for just one Dollar:
 https://www.sparkfun.com/products/10349
 http://www.adafruit.com/products/1794
 
@@ -188,7 +188,7 @@ http://www.alibaba.com/product-detail/-MOSFET-P-CH-40V-83A_60202298034.html
 http://parts.serendipityelectronicsinc.com/?part=NP83P04PDG&search=search
 
 A pretty good match for a Adafruit 5V/10A power supply is the TIP137 – 8A (12A peak)
-This is an example of a so-called Darlington Transistor: it has a driver Transistor already included in the package. In this case add a 2.2K Resistor at the  Base.
+This is an example of a so-called **Darlington Transistor**: it has a driver Transistor already included in the package. In this case add a 2.2K Resistor at the  Base.
 http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=tip137
 
 ### (Hey, for the same price you get the 27A version from Sparkfun!)
