@@ -1,6 +1,5 @@
 **Welcome to the FASTLED using a push button to switch entire installations ON and Off wiki!** 
 
-### Work still in progress
 
 
 On large installation of LED strips there are some issues: 
@@ -169,7 +168,7 @@ Only if the Gate is opened wide enough, water will flow.
 
 The voltage necessary on the gate is usually 9 .. 12V to open the gate enough.
 As our LED strips are running on 5V we have to find a MosFET that opens its gate already at 5V.
-Look for a PNP Logic Level MosFET or a PNP Darlington Transistor
+### Look for a PNP Logic Level MosFET or a PNP Darlington Transistor
 
 From Sparkfun 27A for just one Dollar:
 https://www.sparkfun.com/products/10349
