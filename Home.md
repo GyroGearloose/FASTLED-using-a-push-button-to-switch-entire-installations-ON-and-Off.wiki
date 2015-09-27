@@ -259,8 +259,10 @@ If you need a quick and dirty power switch (or solid state relay) this is all yo
 ![](https://cloud.githubusercontent.com/assets/5471090/10122033/4670dafa-6509-11e5-9c81-cf72b9626258.jpg)
 
 
-If you use the ### CD4011BPWR 
-you won’t have all this trouble !  
+As mentioned before, if you use the **CD4011BPWR** 
+you won’t have all this trouble ! 
+It's input range is 3-18V, that means your power supply can have 5.6V and everything works fine.
+The 74xx Family's input range is 3-5V and if your power supply is slightly above this you have to add a voltage divider.  
 http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=CD4011BE
 http://www.conrad.de/ce/de/product/1015421/Logik-IC-CD4011BE-PDIP-14-Texas-Instruments?ref=searchDetail
 On the other hand I wanted to share that the problem can be solved with just 4 Resistors.
