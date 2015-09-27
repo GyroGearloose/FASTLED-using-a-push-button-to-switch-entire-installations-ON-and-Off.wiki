@@ -192,6 +192,8 @@ Before you heat up your solder iron, make sure the circuit works, even if it loo
 
 Then you are ready to make your own strip board:
 
+https://cloud.githubusercontent.com/assets/5471090/10121775/25c55ac2-64fc-11e5-81e9-3ba6ff9d2395.jpg
+
 For high amperage you might have to put thick solder lines on the power strips
 They are usually 0.035mm thick and 2.5mm wide. That results in a resistance of 1.5 mOhm  per every 10mm. Without it 30A will burn the traces out.
 https://www.youtube.com/watch?t=288&v=L9q5vwCESEQ
@@ -208,13 +210,12 @@ It powers first the LED strip(s), and the µController. The delay caused by the 
 ***
 
 Just to make this Tutorial complete, here is an example of a NPN Low Side driver.
-DO NOT USE  IT ON LED STRIPS !
+### DO NOT USE  IT ON LED STRIPS !
 
 The circuit of Mosaic Industries is very versatile. Chapeau!
 Check out their tutorial, they have more on it, e.g. 
 short press turns power to a circuit ON, but a longer button hold is needed to toggle it OFF.
 http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/electronic-circuits/push-button-switch-turn-on/latching-toggle-power-switch
-
 
 
 
