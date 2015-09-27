@@ -158,6 +158,8 @@ Little differences in naming can make a big difference in pinout.
 Sketch a logic circuit as shown above. 
 A, and B are inputs, Y is output.
 
+***
+
 ### 3. Select the MosFET
 MosFETs use the Field Effect to close the gap between Source and Drain. 
 
@@ -216,6 +218,7 @@ I built the circuit and tested it with my Lab Power supply – all worked fine.
 # FAIL !!
 
 Connected it to my 5V brick power supply and found that the drain is always on.
+***
 ###5. Debug time!
 
 **First finding:**
@@ -256,7 +259,7 @@ The value is not critical at all, anything between 1KOhm and 1MOhm is fine.
 
 
 ### I added in my circuit the voltage divider and a ‘pull-up’ Resistor and finally the circuit works.
-
+***
 ### 6. Schematics
 ![](https://cloud.githubusercontent.com/assets/5471090/10122033/4670dafa-6509-11e5-9c81-cf72b9626258.jpg)
 
@@ -270,7 +273,7 @@ http://www.conrad.de/ce/de/product/1015421/Logik-IC-CD4011BE-PDIP-14-Texas-Instr
 
 **On the other hand I wanted to share that the problem can be solved with just 3 Resistors.**
 
-
+***
 ### 7. Now you are ready to make your own strip board:
 
 ![](https://cloud.githubusercontent.com/assets/5471090/10122040/9cf77d3e-6509-11e5-99a8-c92da4cba50d.jpg)
