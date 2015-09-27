@@ -192,7 +192,7 @@ Before you heat up your solder iron, make sure the circuit works, even if it loo
 
 Then you are ready to make your own strip board:
 
-https://cloud.githubusercontent.com/assets/5471090/10121775/25c55ac2-64fc-11e5-81e9-3ba6ff9d2395.jpg
+![](https://cloud.githubusercontent.com/assets/5471090/10121775/25c55ac2-64fc-11e5-81e9-3ba6ff9d2395.jpg)
 
 For high amperage you might have to put thick solder lines on the power strips
 They are usually 0.035mm thick and 2.5mm wide. That results in a resistance of 1.5 mOhm  per every 10mm. Without it 30A will burn the traces out.
