@@ -148,10 +148,13 @@ I found that there are a myriad of ICs out there and they have little but mean d
 
 Make sure you have the exact datasheet for the IC you are using. 
 Little differences in naming can make a big difference in pinout.
-Sketch a logic circuit as shown above. A, and B are inputs, Y is output.
+Sketch a logic circuit as shown above. 
+A, and B are inputs, Y is output.
 
-Selecting the MosFET
+### Selecting the MosFET
 MosFETs use the Field Effect to close the gap between Source and Drain. 
+
+![](https://cloud.githubusercontent.com/assets/5471090/8201589/b6dc245c-14d2-11e5-895f-63cee9da87c3.jpg)
 
 In a Nutshell: 
 Source can be compared with a water reservoir; Drain is the hose you are pumping water in; Gate is the valve that opens. 
