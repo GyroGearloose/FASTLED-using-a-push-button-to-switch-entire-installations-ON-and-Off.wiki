@@ -169,7 +169,7 @@ MosFETs use the Field Effect to close the gap between Source and Drain.
 In a Nutshell: 
 Source can be compared with a water reservoir; Drain is the hose you are pumping water in; Gate is the valve that opens. 
 Only if the Gate is opened wide enough, water will flow. 
-
+More details here: http://www.piclist.com/images/www/hobby_elec/e_ckt30_6.htm
 
 The voltage necessary on the gate is usually 9 .. 12V to open the gate enough.
 As our LED strips are running on 5V we have to find a MosFET that opens its gate already at 5V.
