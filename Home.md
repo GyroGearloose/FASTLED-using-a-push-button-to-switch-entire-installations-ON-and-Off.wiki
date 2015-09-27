@@ -18,7 +18,7 @@ like this,
 
 ### but we want to have a slick tiny push button 
 (e.g. for those who use the push button included in most 
-incremental encoders).
+**incremental encoders**).
 
 
  
