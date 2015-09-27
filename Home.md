@@ -221,6 +221,20 @@ That means we need to get the Vcc of the IC so far down that it never reaches 5.
 
 As the IC only draws about 1 mA a Voltage Divider seems to be a good solution.
 
+![](https://cloud.githubusercontent.com/assets/5471090/10121777/336d40d6-64fc-11e5-93f3-baae15794776.jpg)
+Now the logic is working between 3V and 7V Input.
+
+
+
+Second Finding:
+The initial state when powered on was OFF. After button press it switches ON. That worked.
+Next button press – still ON !!  it should switch OFF now.
+
+The Field Effect of a MosFET builds up a trace between Drain and Source. This is controlled by the Gate. As described before, the higher the voltage on the Gate, the larger the trace gets.
+What happens when the Voltage at the Gate is switched off? Nothing !
+Well, almost nothing. The Field Effect is getting smaller, but still enough to keep the trace between Drain and Source open – and current still flows.
+The Field Effect keeps on weakening over the time until the trace brakes open, and then the current stops flowing.
+This is the reason why in MosFET circuits you can find a Resistor between Gate and Drain.
 
 Then you are ready to make your own strip board:
 
