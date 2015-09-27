@@ -246,7 +246,7 @@ If you need a quick and dirty power switch (or solid state relay) this is all yo
 . . . and yes, it can get hot!   
 . . . and yet, the metal strip on a PNP FET is +Voltage, so please don’t mount it to Ground. 
 
-![](https://cloud.githubusercontent.com/assets/5471090/10121984/1154243c-6507-11e5-94a7-e864d020dfa9.jpg)
+![](https://cloud.githubusercontent.com/assets/5471090/10122050/d7d15b64-6509-11e5-9fb2-8e124bc656ef.jpg)
 
 
 I added in my circuit the voltage divider and a ‘pull-up’ Resistor and finally the circuit works.
