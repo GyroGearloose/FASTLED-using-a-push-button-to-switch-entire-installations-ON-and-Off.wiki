@@ -140,7 +140,12 @@ Selecting the Logic IC
 
 Mosaic Industries quotes: “Any CMOS NAND gate can be used, including Schmitt trigger gates. In fact, any inverting devices can be used with minor changes to the circuit: a hex inverter, open collector inverters, NAND or NOR gates, transistors, FETs or MOSFETs.”
 
-My choice was an IC from the 7400 family, the SN74LS02N; built the circuit and nothing worked as promised!
+## If possible use the CD4011BPWR  
+http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=CD4011BE
+http://www.conrad.de/ce/de/product/1015421/Logik-IC-CD4011BE-PDIP-14-Texas-Instruments?ref=searchDetail
+The "minor changes to the circuit" took me long hours to figure out!
+
+However, my choice was an IC from the 7400 family, the SN74LS02N; built the circuit and nothing worked as promised!
 I found that there are a myriad of ICs out there and they have little but mean differences in their pinouts. To top it off, the data sheets do not always have such handy schematics:
 
 ![](https://cloud.githubusercontent.com/assets/5471090/10121798/902dde7e-64fd-11e5-804b-b53f492c6a38.jpg)
