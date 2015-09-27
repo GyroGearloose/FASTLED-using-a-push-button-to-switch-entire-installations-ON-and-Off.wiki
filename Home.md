@@ -143,7 +143,7 @@ Mosaic Industries quotes: “Any CMOS NAND gate can be used, including Schmitt t
 My choice was an IC from the 7400 family, the SN74LS02N; built the circuit and nothing worked as promised!
 I found that there are a myriad of ICs out there and they have little but mean differences in their pinouts. To top it off, the data sheets do not always have such handy schematics:
 
-
+![](https://cloud.githubusercontent.com/assets/5471090/10121798/902dde7e-64fd-11e5-804b-b53f492c6a38.jpg)
 Make sure you have the exact datasheet for the IC you are using. 
 Little differences in naming can make a big difference in pinout.
 Sketch a logic circuit as shown above. A, and B are inputs, Y is output.
