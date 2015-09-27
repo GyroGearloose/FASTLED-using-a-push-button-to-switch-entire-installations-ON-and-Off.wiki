@@ -56,7 +56,7 @@ They are using just the same principle.
 [  8  Amps Switch](https://cloud.githubusercontent.com/assets/5471090/8201516/366bd268-14d2-11e5-9cb2-29d78e6f4273.jpg)
  [with TIP137](http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=tip137)
 
-[27 Amps Switch](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
+[24 Amps Switch](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
  [with NDP6020P](https://www.sparkfun.com/products/12901)
 
 [100 Amps Switch](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
