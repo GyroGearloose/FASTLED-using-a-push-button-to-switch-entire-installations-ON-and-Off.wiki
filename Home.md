@@ -251,11 +251,11 @@ If you need a quick and dirty power switch (or solid state relay) this is all yo
 
 I added in my circuit the voltage divider and a ‘pull-up’ Resistor and finally the circuit works.
 
-![](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
+![](https://cloud.githubusercontent.com/assets/5471090/10122033/4670dafa-6509-11e5-9c81-cf72b9626258.jpg)
 
 Then you are ready to make your own strip board:
 
-![](https://cloud.githubusercontent.com/assets/5471090/10121775/25c55ac2-64fc-11e5-81e9-3ba6ff9d2395.jpg)
+![](https://cloud.githubusercontent.com/assets/5471090/10122040/9cf77d3e-6509-11e5-99a8-c92da4cba50d.jpg)
 
 For high amperage you might have to put thick solder lines on the power strips
 They are usually 0.035mm thick and 2.5mm wide. That results in a resistance of 1.5 mOhm  per every 10mm. Without it 30A will burn the traces out.
