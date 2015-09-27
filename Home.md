@@ -173,7 +173,7 @@ From ONsemi  BBS3002 – whooping 100 Amps (!)   for 4.10$
 http://www.digikey.com/product-detail/en/BBS3002-DL-1E/BBS3002-DL-1EOSCT-ND/5213194
 
 
-My friends from Renesas provided me with this dude: NP83P04PDG   - whooping 83 Amps (!)
+Renesas provided me with this dude: NP83P04PDG   - whooping 83 Amps (!)
 http://documentation.renesas.com/doc/DocumentServer/D18690EJ3V0DS00.pdf
 
 However, it might be hard to find
@@ -183,7 +183,8 @@ http://parts.serendipityelectronicsinc.com/?part=NP83P04PDG&search=search
 A pretty good match for a Adafruit 5V/10A power supply is the TIP137 – 8A (12A peak)
 This is an example of a so-called Darlington Transistor: it has a driver Transistor already included in the package. In this case add a 2.2K Resistor at the  Base.
 http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=tip137
-(Hey, for the same price you get the 27A version from Sparkfun!)
+
+### (Hey, for the same price you get the 27A version from Sparkfun!)
 
 ![](https://cloud.githubusercontent.com/assets/5471090/10121834/b838fc1c-64ff-11e5-972c-2a86c0ce3d97.jpg)
 ![](https://cloud.githubusercontent.com/assets/5471090/8201516/366bd268-14d2-11e5-9cb2-29d78e6f4273.jpg)
