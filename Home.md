@@ -280,7 +280,7 @@ They are usually 0.035mm thick and 2.5mm wide. That results in a resistance of 1
 https://www.youtube.com/watch?t=288&v=L9q5vwCESEQ
 
 You also want to check the temperature of the driver Transistor / MosFET – just to make sure.
-Yes, they can get hot – very hot: the Junction temp of a TIP137 is max 150°C, and the FQP27P06 from Sparkfun rates with 175°C. If you can still (carefully !) touch them you are absolutely on the safe side.
+**Yes, they can get hot – very hot**: the Junction temp of a TIP137 is max 150°C, and the FQP27P06 from Sparkfun rates with 175°C. If you can still (carefully !) touch them you are absolutely on the safe side.
 
 Attach the button pins e.g. to your rotary encoder button (usually the two pins opposite to the three pins) and you got a slick design.
 
