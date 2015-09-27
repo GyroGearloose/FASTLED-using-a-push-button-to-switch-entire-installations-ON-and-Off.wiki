@@ -199,9 +199,27 @@ Always keep in mind: if the output is not enough, just place a second or third T
 ***
 
 Next Step: 
-Breadboard it !!
+
+****Breadboard it !!
 Before you heat up your solder iron, make sure the circuit works, even if it looks so simple.
 (I can tell you, I’ve been in the valley of tears!)
+I built the circuit and tested it with my Lab Power supply – all worked fine.
+
+![](https://cloud.githubusercontent.com/assets/5471090/10121917/bd2818da-6503-11e5-81b7-b12b2bef399f.jpg)
+
+# FAIL !!
+
+Connected it to my 5V brick power supply and found that the drain is always on.
+Debugging time!
+
+First finding:
+I built the circuit with my Lab power supply and had it sitting at 5.0V
+The 5V brick power supply had an output of 5.6V. Turning my Lab power supply up to 5.6V showed the same effect. I found in the datasheet of the SN74LS02N that max. Supply voltage is 7V; recommended operating condition, max. 5.25V 
+
+Above 5.25V was exactly the moment the logic IC switched all outputs to high.
+That means we need to get the Vcc of the IC so far down that it never reaches 5.2V but still works at the lowest voltage, let’s say 4V.
+
+As the IC only draws about 1 mA a Voltage Divider seems to be a good solution.
 
 
 Then you are ready to make your own strip board:
@@ -230,5 +248,4 @@ The circuit of Mosaic Industries is very versatile. Chapeau!
 Check out their tutorial, they have more on it, e.g. 
 short press turns power to a circuit ON, but a longer button hold is needed to toggle it OFF.
 http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/electronic-circuits/push-button-switch-turn-on/latching-toggle-power-switch
-
 
