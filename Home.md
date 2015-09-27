@@ -180,7 +180,7 @@ From ONsemi  BBS3002 – whooping 100 Amps (!)   for 4.10$
 http://www.digikey.com/product-detail/en/BBS3002-DL-1E/BBS3002-DL-1EOSCT-ND/5213194
 
 
-Renesas provided me with this dude: NP83P04PDG   - whooping 83 Amps (!)
+Renesas provided me with this dude: NP83P04PDG
 http://documentation.renesas.com/doc/DocumentServer/D18690EJ3V0DS00.pdf
 
 However, it might be hard to find
