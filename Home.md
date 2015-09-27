@@ -57,7 +57,7 @@ They are using just the same principle.
  [with TIP137](http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=tip137)
 
 [25 Amps Switch](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
- [with NDP6020P](https://www.sparkfun.com/products/12901)
+ [with FQP27P06](https://www.sparkfun.com/products/12901)
 
 [100 Amps Switch](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
  [with ONsemi BBS3002](http://www.digikey.com/product-detail/en/BBS3002-DL-1E/BBS3002-DL-1EOSCT-ND/5213194)
