@@ -179,6 +179,7 @@ A pretty good match for a Adafruit 5V/10A power supply is the TIP137 – 8A (12A
 This is an example of a so-called Darlington Transistor: it has a driver Transistor already included in the package. In this case add a 2.2K Resistor at the  Base.
 
 ![](https://cloud.githubusercontent.com/assets/5471090/10121834/b838fc1c-64ff-11e5-972c-2a86c0ce3d97.jpg)
+![](https://cloud.githubusercontent.com/assets/5471090/8201516/366bd268-14d2-11e5-9cb2-29d78e6f4273.jpg)
 
 Always keep in mind: if the output is not enough, just place a second or third Transistor / FET in parallel. At a certain point you might have to start to play with the Base Resistor value.
 
