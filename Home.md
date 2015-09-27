@@ -249,9 +249,17 @@ If you need a quick and dirty power switch (or solid state relay) this is all yo
 ![](https://cloud.githubusercontent.com/assets/5471090/10122050/d7d15b64-6509-11e5-9fb2-8e124bc656ef.jpg)
 
 
-I added in my circuit the voltage divider and a ‘pull-up’ Resistor and finally the circuit works.
+### I added in my circuit the voltage divider and a ‘pull-up’ Resistor and finally the circuit works.
 
 ![](https://cloud.githubusercontent.com/assets/5471090/10122033/4670dafa-6509-11e5-9c81-cf72b9626258.jpg)
+
+
+If you use the ### CD4011BPWR 
+you won’t have all this trouble !  
+http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=CD4011BE
+http://www.conrad.de/ce/de/product/1015421/Logik-IC-CD4011BE-PDIP-14-Texas-Instruments?ref=searchDetail
+On the other hand I wanted to share that the problem can be solved with just 4 Resistors.
+
 
 Then you are ready to make your own strip board:
 
@@ -273,7 +281,10 @@ It powers first the LED strip(s), and the µController. The delay caused by the 
 ***
 
 Just to make this Tutorial complete, here is an example of a NPN Low Side driver.
-### DO NOT USE  IT ON LED STRIPS !
+### DO NOT USE NPN MOSFETs TO SWITCH POWER FOR LED STRIPS !
+
+![](https://cloud.githubusercontent.com/assets/5471090/10122070/efd82084-650a-11e5-9b10-2e2670ecb440.jpg)
+
 
 The circuit of Mosaic Industries is very versatile. Chapeau!
 Check out their tutorial, they have more on it, e.g. 
