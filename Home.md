@@ -35,7 +35,7 @@ incremental encoders).
 
 ### Wait: if 3A is enough for you stop reading further and just turn to Adafruit
 https://www.adafruit.com/products/1400
-They are using just the same principle.
+They are using just the same principle. 
 
 ### Not enough? I can understand you. You can now dig into the details:
 How does the circuit work ?
