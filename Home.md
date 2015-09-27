@@ -248,9 +248,9 @@ This is the reason why in MosFET circuits you can find a Resistor between Gate a
 It pulls the Gate charge off and lets the MosFet switch OFF. Similar to a pull-up Resistor.
 The value is not critical at all, anything between 1KOhm and 1MOhm is fine. 
 
-If you need a quick and dirty power switch (or solid state relay) this is all you need.   
+**If you need a quick and dirty power switch** (or solid state relay) this is all it takes:   
 . . . and yes, it can get hot!   
-. . . and yet, the metal strip on a PNP FET is +Voltage, so please don’t mount it to Ground. 
+. . . and yes, the metal strip on a PNP FET is **+Voltage**, so please don’t mount it to Ground. 
 
 ![](https://cloud.githubusercontent.com/assets/5471090/10122050/d7d15b64-6509-11e5-9fb2-8e124bc656ef.jpg)
 
