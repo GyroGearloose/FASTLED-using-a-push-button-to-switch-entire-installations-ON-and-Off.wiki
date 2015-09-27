@@ -39,26 +39,28 @@ They are using just the same principle.
 ### Not enough? I can understand you. You can now dig into the details:
 How does the circuit work ?
 
-Select the Logic IC
+1. Select the Logic IC
 
-Select the MosFET
+2. Select the MosFET
 
-Breadboard it !!
+3. Breadboard it !!
 
-Debug it
+4. Debug 
 
-Schematics
+5. Schematics
 
-Create your Strip Board
+6. Create your own Strip Board
  
 ### For for the ones who just want the results can go here directly:
 
-  8  Amps Switch
+[  8  Amps Switch](https://cloud.githubusercontent.com/assets/5471090/8201516/366bd268-14d2-11e5-9cb2-29d78e6f4273.jpg)
+ [with TIP137](http://www.newark.com/webapp/wcs/stores/servlet/Search?catalogId=15003&langId=-1&storeId=10194&gs=true&st=tip137)
 
-27 Amps Switch
+[27 Amps Switch](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
+ [with NDP6020P](https://www.sparkfun.com/products/12901)
 
-80 Amps Switch
-
+[100 Amps Switch](https://cloud.githubusercontent.com/assets/5471090/10121993/942f1e34-6507-11e5-996a-7d4628462835.jpg)
+ [with ONsemi BBS3002](http://www.digikey.com/product-detail/en/BBS3002-DL-1E/BBS3002-DL-1EOSCT-ND/5213194)
 
 
 
