@@ -276,8 +276,9 @@ http://www.conrad.de/ce/de/product/1015421/Logik-IC-CD4011BE-PDIP-14-Texas-Instr
 ***
 ### 7. Now you are ready to make your own strip board:
 
-![](https://cloud.githubusercontent.com/assets/5471090/10122040/9cf77d3e-6509-11e5-99a8-c92da4cba50d.jpg)
+![](https://cloud.githubusercontent.com/assets/5471090/10876928/9c6f4d66-8141-11e5-88f2-5ea7f8f5123f.jpg)
 
+![](https://cloud.githubusercontent.com/assets/5471090/10876936/b323f5b6-8141-11e5-82fc-158ea8cce92e.jpg)
 For high amperage you might have to put thick solder lines on the power strips
 They are usually 0.035mm thick and 2.5mm wide. That results in a resistance of 1.5 mOhm  per every 10mm. Without it 30A will burn the traces out.
 https://www.youtube.com/watch?t=288&v=L9q5vwCESEQ
