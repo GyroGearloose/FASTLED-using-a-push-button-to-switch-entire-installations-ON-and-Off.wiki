@@ -1,6 +1,6 @@
 ### Welcome to the FASTLED using a push button to switch entire installations ON and Off wiki!
 
-
+### updated circuits and breadboards
 
 On large installations of LED strips there are some issues: 
 
